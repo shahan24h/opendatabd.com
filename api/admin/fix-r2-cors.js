@@ -1,6 +1,6 @@
 // POST /api/admin/fix-r2-cors
 // One-time endpoint: sets CORS on the R2 bucket so browsers can PUT files.
-// Admin-only. Safe to leave in place — it just reads/writes bucket metadata.
+// Admin-only. Safe to leave in place - it just reads/writes bucket metadata.
 import { S3Client, PutBucketCorsCommand, GetBucketCorsCommand } from '@aws-sdk/client-s3';
 import { supabaseAdmin, verifyAuth } from '../../lib/supabase.js';
 

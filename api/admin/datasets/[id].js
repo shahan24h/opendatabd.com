@@ -1,4 +1,4 @@
-// PATCH /api/admin/datasets/:id — update dataset status
+// PATCH /api/admin/datasets/:id - update dataset status
 // Admin only
 import { supabaseAdmin, verifyAuth } from '../../../lib/supabase.js';
 

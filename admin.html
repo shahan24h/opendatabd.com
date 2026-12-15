@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Admin — OpenDataBD</title>
+<title>Admin | OpenDataBD</title>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script>
@@ -103,15 +103,15 @@ tailwind.config = {
   <!-- Stats -->
   <div class="grid grid-cols-3 gap-4 mb-8">
     <div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-5 text-center">
-      <p id="stat-pending" class="text-3xl font-extrabold font-headline-lg text-on-surface tabular-nums">—</p>
+      <p id="stat-pending" class="text-3xl font-extrabold font-headline-lg text-on-surface tabular-nums">-</p>
       <p class="text-sm text-on-surface-variant mt-1">Pending Review</p>
     </div>
     <div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-5 text-center">
-      <p id="stat-active" class="text-3xl font-extrabold font-headline-lg text-on-surface tabular-nums">—</p>
+      <p id="stat-active" class="text-3xl font-extrabold font-headline-lg text-on-surface tabular-nums">-</p>
       <p class="text-sm text-on-surface-variant mt-1">Published</p>
     </div>
     <div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-5 text-center">
-      <p id="stat-rejected" class="text-3xl font-extrabold font-headline-lg text-on-surface tabular-nums">—</p>
+      <p id="stat-rejected" class="text-3xl font-extrabold font-headline-lg text-on-surface tabular-nums">-</p>
       <p class="text-sm text-on-surface-variant mt-1">Rejected</p>
     </div>
   </div>
@@ -269,8 +269,8 @@ function datasetCard(d) {
   const statusClass = { pending: 'status-pending', active: 'status-active', rejected: 'status-rejected' }[d.status];
   const statusLabel = d.status.charAt(0).toUpperCase() + d.status.slice(1);
   const formats = Array.isArray(d.format) ? d.format : (d.format ? [d.format] : []);
-  const submitter = d.submitter?.email ?? '—';
-  const submittedAt = d.created_at ? new Date(d.created_at).toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' }) : '—';
+  const submitter = d.submitter?.email ?? '-';
+  const submittedAt = d.created_at ? new Date(d.created_at).toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' }) : '-';
 
   const actions = {
     pending: `

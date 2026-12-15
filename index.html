@@ -200,7 +200,7 @@
   ::-webkit-scrollbar-thumb { background: #3a4744; border-radius: 10px; }
   ::-webkit-scrollbar-thumb:hover { background: #DA291C; }
 
-  /* CSS marquee animations — run on compositor, reliable on all devices */
+  /* CSS marquee animations - run on compositor, reliable on all devices */
   @keyframes marquee-left {
     from { transform: translateX(0); }
     to   { transform: translateX(-50%); }
@@ -395,11 +395,11 @@
     <div class="max-w-container mx-auto px-4 md:px-margin-desktop">
       <dl class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 text-center divide-x-0 md:divide-x divide-white/10">
         <div class="flex flex-col items-center gap-1">
-          <dt id="stat-datasets" class="font-display impact-heading text-white text-4xl tabular-nums">—</dt>
+          <dt id="stat-datasets" class="font-display impact-heading text-white text-4xl tabular-nums">0</dt>
           <dd class="text-on-surface/60 text-xs uppercase tracking-widest font-mono">Public Datasets</dd>
         </div>
         <div class="flex flex-col items-center gap-1">
-          <dt id="stat-contributors" class="font-display impact-heading text-white text-4xl tabular-nums">—</dt>
+          <dt id="stat-contributors" class="font-display impact-heading text-white text-4xl tabular-nums">0</dt>
           <dd class="text-on-surface/60 text-xs uppercase tracking-widest font-mono">Contributors</dd>
         </div>
         <div class="flex flex-col items-center gap-1">
@@ -407,7 +407,7 @@
           <dd class="text-on-surface/60 text-xs uppercase tracking-widest font-mono">Districts Covered</dd>
         </div>
         <div class="flex flex-col items-center gap-1">
-          <dt id="stat-downloads" class="font-display impact-heading text-white text-4xl tabular-nums">—</dt>
+          <dt id="stat-downloads" class="font-display impact-heading text-white text-4xl tabular-nums">0</dt>
           <dd class="text-on-surface/60 text-xs uppercase tracking-widest font-mono">Downloads</dd>
         </div>
       </dl>
@@ -544,7 +544,7 @@
         if (!dragging) return;
         dragging = false;
         row.classList.remove('dragging');
-        // Resume CSS animation — snap back to animation cleanly
+        // Resume CSS animation - snap back to animation cleanly
         row.style.transform = '';
       }
 
@@ -860,7 +860,7 @@ function datasetCard(d) {
   return `<article class="flex flex-col bg-surface-container border border-white/10 rounded-xl overflow-hidden hover:-translate-y-0.5 hover:border-brand-red/30 hover:shadow-lg transition-all duration-200">
     <div class="p-5 flex-1 flex flex-col">
       <div class="flex items-center justify-between mb-3">
-        <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-surface-high text-on-surface/70">${esc(d.category??'—')}</span>
+        <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-surface-high text-on-surface/70">${esc(d.category??'Other')}</span>
         ${fmt_?`<span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-surface-high text-brand-green-soft">${esc(fmt_)}</span>`:''}
       </div>
       <a href="dataset-view.html?id=${esc(d.id)}" class="font-bold text-white mb-2 leading-snug hover:text-brand-red transition-colors block">${esc(d.title)}</a>

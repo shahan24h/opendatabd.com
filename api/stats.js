@@ -1,4 +1,4 @@
-// GET /api/stats — live counts for the homepage stats bar and category grid
+// GET /api/stats - live counts for the homepage stats bar and category grid
 // Public, cached 60s at the CDN edge.
 import { supabaseAdmin } from '../lib/supabase.js';
 

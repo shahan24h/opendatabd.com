@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Dataset — opendatabd</title>
+<title>Dataset | opendatabd</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,Helvetica,sans-serif;font-size:13px;background:#fff;color:#333}
@@ -90,7 +90,7 @@ h2.ds-title{font-size:18px;font-weight:bold;color:#111;margin-bottom:8px;line-he
 <div id="header">
   <h1><a href="/" style="color:inherit;text-decoration:none">open<span>data</span>bd</a></h1>
   <div class="header-right">
-    <span class="tagline">open data for bangladesh &mdash; free, public, accessible</span>
+    <span class="tagline">open data for bangladesh - free, public, accessible</span>
     <div class="header-links">
       <a href="/submit.html">submit dataset</a> |
       <a href="/api-docs.html">api docs</a> |
@@ -204,7 +204,7 @@ function esc(s) {
 }
 
 function fmtDate(iso) {
-  if (!iso) return '—';
+  if (!iso) return '-';
   return new Date(iso).toLocaleDateString('en-GB', {year:'numeric', month:'long', day:'numeric'});
 }
 
@@ -225,7 +225,7 @@ if (!id) {
 }
 
 function renderDataset(d) {
-  document.title = `${d.title} — opendatabd`;
+  document.title = `${d.title} - opendatabd`;
   document.getElementById('loading-msg').style.display = 'none';
   document.getElementById('ds-content').style.display = 'block';
 
@@ -259,8 +259,8 @@ function renderDataset(d) {
     : esc(d.source);
   document.getElementById('ds-format').textContent = d.format;
   document.getElementById('ds-division-detail').textContent = d.division || 'nationwide';
-  document.getElementById('ds-size').textContent = [d.rows_count, d.file_size].filter(Boolean).join(' · ') || '—';
-  document.getElementById('ds-license').innerHTML = `${esc(d.license)} — <a href="/api-docs.html#license">details</a>`;
+  document.getElementById('ds-size').textContent = [d.rows_count, d.file_size].filter(Boolean).join(' · ') || '-';
+  document.getElementById('ds-license').innerHTML = `${esc(d.license)} - <a href="/api-docs.html#license">details</a>`;
   document.getElementById('ds-updated').textContent = fmtDate(d.updated_at);
   document.getElementById('ds-added').textContent = fmtDate(d.created_at);
   document.getElementById('ds-submitted').textContent = d.submitted_by || 'OpenDataBD team';
@@ -295,7 +295,7 @@ function renderDataset(d) {
         `<li><a href="/dataset.html?id=${x.id}">${esc(x.title.length > 42 ? x.title.slice(0,40)+'…' : x.title)}</a></li>`
       ).join('');
     })
-    .catch(() => { document.getElementById('similar-list').innerHTML = '<li>—</li>'; });
+    .catch(() => { document.getElementById('similar-list').innerHTML = '<li>-</li>'; });
 }
 </script>
 </body>

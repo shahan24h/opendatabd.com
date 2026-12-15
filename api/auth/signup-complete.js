@@ -20,7 +20,7 @@ export default async function handler(req, res) {
       html:    welcomeEmail({ name }),
     });
   } catch (err) {
-    // Email failure is non-fatal — log and continue
+    // Email failure is non-fatal - log and continue
     console.error('[resend] welcome email failed:', err.message);
   }
 

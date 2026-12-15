@@ -1,4 +1,4 @@
-// Generates a Supabase recovery link (admin API — no email sent by Supabase)
+// Generates a Supabase recovery link (admin API - no email sent by Supabase)
 // then delivers it through Resend so we bypass Supabase's low email rate-limits.
 import { supabaseAdmin }                 from '../../lib/supabase.js';
 import { resend, FROM, APP_URL,
@@ -29,7 +29,7 @@ export default async function handler(req, res) {
     });
   }
 
-  // Always 200 — never reveal whether the email is registered
+  // Always 200 - never reveal whether the email is registered
   return res.status(200).json({
     message: 'If that email is registered, a reset link is on its way.',
   });
