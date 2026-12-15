@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Dataset — OpenDataBD</title>
+<title>Dataset | OpenDataBD</title>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script>
@@ -263,13 +263,13 @@ async function loadDataset(id) {
 
 function renderDataset(d) {
   currentDataset = d;
-  document.title = `${d.title} — OpenDataBD`;
+  document.title = `${d.title} - OpenDataBD`;
 
   // ── Badges ────────────────────────────────────────────────────────────────
   const formats = Array.isArray(d.format) ? d.format : (d.format ? [d.format] : []);
   const badgeRow = document.getElementById('badge-row');
   badgeRow.innerHTML = `
-    <span class="font-label-caps text-label-caps text-secondary tracking-widest bg-secondary-fixed px-3 py-1 rounded-full">${esc(d.category ?? '—')}</span>
+    <span class="font-label-caps text-label-caps text-secondary tracking-widest bg-secondary-fixed px-3 py-1 rounded-full">${esc(d.category ?? '-')}</span>
     ${formats.map(f => `<span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg border ${FMT_COLORS[f] ?? 'bg-surface-container text-on-surface-variant'}">${esc(f)}</span>`).join('')}
     ${d.division && d.division !== 'nationwide' ? `<span class="text-xs font-medium px-3 py-1 rounded-full bg-surface-container text-on-surface-variant">${esc(d.division)}</span>` : ''}
   `;

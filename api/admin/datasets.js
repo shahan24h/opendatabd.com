@@ -1,4 +1,4 @@
-// GET /api/admin/datasets — all datasets with submitter info + stats
+// GET /api/admin/datasets - all datasets with submitter info + stats
 // Admin only (role = 'admin' in profiles table)
 import { supabaseAdmin, verifyAuth } from '../../lib/supabase.js';
 

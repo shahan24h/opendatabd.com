@@ -1,5 +1,5 @@
 /**
- * OpenDataBD — browser auth module
+ * OpenDataBD - browser auth module
  * Uses Supabase JS v2 (CDN ESM build).
  * Config is fetched from /api/config so no secrets live in static files.
  */
@@ -37,7 +37,7 @@ export async function signUp(email, password, fullName = '') {
   });
 
   if (!error && data.session) {
-    // Send welcome email via our server (fire-and-forget — no await)
+    // Send welcome email via our server (fire-and-forget - no await)
     fetch('/api/auth/signup-complete', {
       method:  'POST',
       headers: {

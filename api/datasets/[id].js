@@ -1,5 +1,5 @@
-// GET    /api/datasets/:id  — fetch single dataset + increment view count
-// DELETE /api/datasets/:id  — delete an owner's dataset and its MinIO object
+// GET    /api/datasets/:id  - fetch single dataset + increment view count
+// DELETE /api/datasets/:id  - delete an owner's dataset and its MinIO object
 import { DeleteObjectCommand, S3Client } from '@aws-sdk/client-s3';
 import { supabaseAdmin, verifyAuth } from '../../lib/supabase.js';
 

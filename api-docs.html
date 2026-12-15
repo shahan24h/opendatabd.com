@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>API Docs — OpenDataBD</title>
+<title>API Docs | OpenDataBD</title>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script>
@@ -126,19 +126,19 @@ tailwind.config = {
             <tr class="hover:bg-surface-container-low/50 transition-colors">
               <td class="px-5 py-3"><span class="badge-get font-mono text-xs font-bold px-2 py-0.5 rounded">GET</span></td>
               <td class="px-5 py-3 font-mono text-xs text-on-surface">/api/datasets</td>
-              <td class="px-5 py-3 text-on-surface-variant">—</td>
+              <td class="px-5 py-3 text-on-surface-variant">-</td>
               <td class="px-5 py-3 text-on-surface-variant">List active datasets</td>
             </tr>
             <tr class="hover:bg-surface-container-low/50 transition-colors">
               <td class="px-5 py-3"><span class="badge-get font-mono text-xs font-bold px-2 py-0.5 rounded">GET</span></td>
               <td class="px-5 py-3 font-mono text-xs text-on-surface">/api/datasets/:id</td>
-              <td class="px-5 py-3 text-on-surface-variant">—</td>
+              <td class="px-5 py-3 text-on-surface-variant">-</td>
               <td class="px-5 py-3 text-on-surface-variant">Get single dataset</td>
             </tr>
             <tr class="hover:bg-surface-container-low/50 transition-colors">
               <td class="px-5 py-3"><span class="badge-get font-mono text-xs font-bold px-2 py-0.5 rounded">GET</span></td>
               <td class="px-5 py-3 font-mono text-xs text-on-surface">/api/stats</td>
-              <td class="px-5 py-3 text-on-surface-variant">—</td>
+              <td class="px-5 py-3 text-on-surface-variant">-</td>
               <td class="px-5 py-3 text-on-surface-variant">Platform statistics</td>
             </tr>
             <tr class="hover:bg-surface-container-low/50 transition-colors">
@@ -202,7 +202,7 @@ tailwind.config = {
         <h2 class="font-headline-md text-headline-md">/api/datasets</h2>
       </div>
       <div class="w-12 h-1 bg-secondary rounded-full mb-6"></div>
-      <p class="text-on-surface-variant mb-6">Returns a paginated list of all published datasets. Public — no auth required.</p>
+      <p class="text-on-surface-variant mb-6">Returns a paginated list of all published datasets. Public - no auth required.</p>
 
       <h3 class="font-semibold text-on-surface mb-3">Query parameters</h3>
       <div class="border border-outline-variant/50 rounded-xl overflow-hidden mb-6">
@@ -216,9 +216,9 @@ tailwind.config = {
             </tr>
           </thead>
           <tbody class="divide-y divide-outline-variant/30 text-on-surface-variant">
-            <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">q</td><td class="px-5 py-3">string</td><td class="px-5 py-3">—</td><td class="px-5 py-3">Full-text search on title</td></tr>
-            <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">category</td><td class="px-5 py-3">string</td><td class="px-5 py-3">—</td><td class="px-5 py-3">Filter by category e.g. <code class="font-mono text-xs bg-surface-container px-1 rounded">Health</code></td></tr>
-            <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">format</td><td class="px-5 py-3">string</td><td class="px-5 py-3">—</td><td class="px-5 py-3">Filter by format e.g. <code class="font-mono text-xs bg-surface-container px-1 rounded">CSV</code></td></tr>
+            <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">q</td><td class="px-5 py-3">string</td><td class="px-5 py-3">-</td><td class="px-5 py-3">Full-text search on title</td></tr>
+            <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">category</td><td class="px-5 py-3">string</td><td class="px-5 py-3">-</td><td class="px-5 py-3">Filter by category e.g. <code class="font-mono text-xs bg-surface-container px-1 rounded">Health</code></td></tr>
+            <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">format</td><td class="px-5 py-3">string</td><td class="px-5 py-3">-</td><td class="px-5 py-3">Filter by format e.g. <code class="font-mono text-xs bg-surface-container px-1 rounded">CSV</code></td></tr>
             <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">page</td><td class="px-5 py-3">integer</td><td class="px-5 py-3">1</td><td class="px-5 py-3">Page number</td></tr>
             <tr class="hover:bg-surface-container-low/50"><td class="px-5 py-3 font-mono text-xs text-on-surface">limit</td><td class="px-5 py-3">integer</td><td class="px-5 py-3">20</td><td class="px-5 py-3">Results per page (max 100)</td></tr>
           </tbody>
@@ -377,9 +377,9 @@ curl "https://opendatabd.com/api/datasets?category=Health&q=hospital&limit=5"</c
 
       <h3 class="font-semibold text-on-surface mb-3">Responses</h3>
       <div class="space-y-3">
-        <div class="flex items-center gap-3 text-sm"><span class="font-mono bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded font-bold">201</span><span class="text-on-surface-variant"><code class="font-mono bg-surface-container px-1 rounded">&#123; "dataset": &#123;...&#125; &#125;</code> — submission created (status: pending)</span></div>
+        <div class="flex items-center gap-3 text-sm"><span class="font-mono bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded font-bold">201</span><span class="text-on-surface-variant"><code class="font-mono bg-surface-container px-1 rounded">&#123; "dataset": &#123;...&#125; &#125;</code> - submission created (status: pending)</span></div>
         <div class="flex items-center gap-3 text-sm"><span class="font-mono bg-error-container text-on-error-container px-2 py-0.5 rounded font-bold">401</span><span class="text-on-surface-variant">Missing or invalid token</span></div>
-        <div class="flex items-center gap-3 text-sm"><span class="font-mono bg-error-container text-on-error-container px-2 py-0.5 rounded font-bold">400</span><span class="text-on-surface-variant">Validation error — missing required fields</span></div>
+        <div class="flex items-center gap-3 text-sm"><span class="font-mono bg-error-container text-on-error-container px-2 py-0.5 rounded font-bold">400</span><span class="text-on-surface-variant">Validation error - missing required fields</span></div>
       </div>
     </section>
 
@@ -626,7 +626,7 @@ async function runPlayground() {
   } catch (err) {
     const isCors = err.message.toLowerCase().includes('failed to fetch') || err.message.toLowerCase().includes('network');
     output.innerHTML = isCors
-      ? `<span style="color:#ba1a1a">// Network error — possible CORS issue if calling a cross-origin URL.\n// Use a relative path like /api/datasets instead.</span>`
+      ? `<span style="color:#ba1a1a">// Network error - possible CORS issue if calling a cross-origin URL.\n// Use a relative path like /api/datasets instead.</span>`
       : `<span style="color:#ba1a1a">// Error: ${err.message}</span>`;
     status.textContent = 'Failed';
     status.className = 'text-xs font-mono text-on-error-container';

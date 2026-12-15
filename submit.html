@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Submit a Dataset — OpenDataBD</title>
+<title>Submit a Dataset | OpenDataBD</title>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script>
@@ -138,7 +138,7 @@ tailwind.config = {
         <div>
           <label class="text-sm font-medium text-on-surface-variant block mb-1.5">Category <span class="text-secondary">*</span></label>
           <select id="f-category" class="w-full px-4 py-3 rounded-xl border border-outline-variant bg-surface-container-low text-on-surface text-sm focus:outline-none focus:ring-2 focus:ring-secondary/40 focus:border-secondary transition-colors">
-            <option value="">— select —</option>
+            <option value="">- select -</option>
             <option value="Agriculture">Agriculture</option>
             <option value="Climate & Weather">Climate &amp; Weather</option>
             <option value="Demographics">Demographics</option>
@@ -162,7 +162,7 @@ tailwind.config = {
         <div>
           <label class="text-sm font-medium text-on-surface-variant block mb-1.5">Format <span class="text-secondary">*</span></label>
           <select id="f-format" class="w-full px-4 py-3 rounded-xl border border-outline-variant bg-surface-container-low text-on-surface text-sm focus:outline-none focus:ring-2 focus:ring-secondary/40 focus:border-secondary transition-colors">
-            <option value="">— select —</option>
+            <option value="">- select -</option>
             <optgroup label="Tabular">
               <option value="CSV">CSV</option>
               <option value="TSV">TSV</option>
@@ -210,7 +210,7 @@ tailwind.config = {
         <div>
           <label class="text-sm font-medium text-on-surface-variant block mb-1.5">License</label>
           <select id="f-license" class="w-full px-4 py-3 rounded-xl border border-outline-variant bg-surface-container-low text-on-surface text-sm focus:outline-none focus:ring-2 focus:ring-secondary/40 focus:border-secondary transition-colors">
-            <option value="CC0">CC0 — Public Domain</option>
+            <option value="CC0">CC0 - Public Domain</option>
             <option value="CC-BY 4.0" selected>CC-BY 4.0</option>
             <option value="CC-BY-SA 4.0">CC-BY-SA 4.0</option>
             <option value="CC-BY-NC 4.0">CC-BY-NC 4.0</option>
@@ -244,7 +244,7 @@ tailwind.config = {
         <div>
         <label class="text-sm font-medium text-on-surface-variant block mb-1.5">
           DOI or Publication Links
-          <span class="text-xs font-normal text-on-surface-variant">(optional — one per line)</span>
+          <span class="text-xs font-normal text-on-surface-variant">(optional - one per line)</span>
         </label>
         <textarea id="f-doi-urls" rows="3"
           placeholder="10.1234/example-one&#10;https://doi.org/10.1234/example-two&#10;https://journal.example/article"
@@ -254,7 +254,7 @@ tailwind.config = {
 
     <!-- Section 3: File upload -->
     <div class="bg-surface-container-lowest border border-outline-variant/50 rounded-xl p-6 space-y-4">
-      <h2 class="font-semibold text-on-surface text-base pb-3 border-b border-outline-variant/40">Upload Dataset File <span class="text-xs font-normal text-on-surface-variant">(optional — max 50 MB)</span></h2>
+      <h2 class="font-semibold text-on-surface text-base pb-3 border-b border-outline-variant/40">Upload Dataset File <span class="text-xs font-normal text-on-surface-variant">(optional - max 50 MB)</span></h2>
 
       <!-- Dropzone -->
       <div id="dropzone"
@@ -633,7 +633,7 @@ async function uploadSingleFile(file, token, fileIndex, totalFiles) {
     xhr.onerror = () => {
       reject(
         new Error(
-          `Upload blocked for "${file.name}" — check the storage CORS configuration.`
+          `Upload blocked for "${file.name}" - check the storage CORS configuration.`
         )
       );
     };

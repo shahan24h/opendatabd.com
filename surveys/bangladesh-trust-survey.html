@@ -448,7 +448,7 @@
 <!-- Progress -->
 <div class="progress-wrap" id="progressWrap">
   <div class="progress-meta">
-    <span id="progressLabel">Section 1 of 6 — Demographics</span>
+    <span id="progressLabel">Section 1 of 6 - Demographics</span>
     <strong id="progressPct">0%</strong>
   </div>
   <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressFill"></div></div>
@@ -465,7 +465,7 @@
 <main class="main">
 
 <!-- ═══════════════════════════════════════════
-     SECTION 0 — DEMOGRAPHICS
+     SECTION 0 - DEMOGRAPHICS
 ═══════════════════════════════════════════ -->
 <div class="section-card active" id="sec0">
   <div class="section-header">
@@ -508,7 +508,7 @@
       <div class="q-number">Question 3</div>
       <div class="q-text">Which division do you currently live in? <span class="q-required">*</span></div>
       <select class="q-select" name="q3" id="q3">
-        <option value="">— Select your division —</option>
+        <option value="">- Select your division -</option>
         <option>Dhaka</option><option>Chittagong</option><option>Rajshahi</option>
         <option>Khulna</option><option>Barishal</option><option>Sylhet</option>
         <option>Rangpur</option><option>Mymensingh</option>
@@ -578,7 +578,7 @@
 
 
 <!-- ═══════════════════════════════════════════
-     SECTION 1 — DAILY GOODS & PRICES
+     SECTION 1 - DAILY GOODS & PRICES
 ═══════════════════════════════════════════ -->
 <div class="section-card" id="sec1">
   <div class="section-header">
@@ -678,7 +678,7 @@
 
 
 <!-- ═══════════════════════════════════════════
-     SECTION 2 — ELECTRICITY & UTILITIES
+     SECTION 2 - ELECTRICITY & UTILITIES
 ═══════════════════════════════════════════ -->
 <div class="section-card" id="sec2">
   <div class="section-header">
@@ -765,7 +765,7 @@
 
 
 <!-- ═══════════════════════════════════════════
-     SECTION 3 — SOCIAL SAFETY
+     SECTION 3 - SOCIAL SAFETY
 ═══════════════════════════════════════════ -->
 <div class="section-card" id="sec3">
   <div class="section-header">
@@ -867,7 +867,7 @@
 
 
 <!-- ═══════════════════════════════════════════
-     SECTION 4 — JOB SECURITY & ECONOMY
+     SECTION 4 - JOB SECURITY & ECONOMY
 ═══════════════════════════════════════════ -->
 <div class="section-card" id="sec4">
   <div class="section-header">
@@ -970,7 +970,7 @@
 
 
 <!-- ═══════════════════════════════════════════
-     SECTION 5 — OVERALL TRUST
+     SECTION 5 - OVERALL TRUST
 ═══════════════════════════════════════════ -->
 <div class="section-card" id="sec5">
   <div class="section-header">
@@ -1042,7 +1042,7 @@
       </div>
     </div>
 
-    <!-- Q35 — open text -->
+    <!-- Q35 - open text -->
     <div class="q-item">
       <div class="q-number">Question 35</div>
       <div class="q-text">Is there anything else you would like to share about your experience with the current government? <span style="color:var(--text-muted);font-size:0.8rem;">(Optional)</span></div>
@@ -1079,7 +1079,7 @@
       <div class="ty-stat-lbl">Topics covered</div>
     </div>
     <div class="ty-stat">
-      <div class="ty-stat-val" id="tyTime">—</div>
+      <div class="ty-stat-val" id="tyTime">-</div>
       <div class="ty-stat-lbl">Minutes taken</div>
     </div>
   </div>
@@ -1105,7 +1105,7 @@
     document.getElementById('progressFill').style.width = pct + '%';
     document.getElementById('progressPct').textContent = pct + '%';
     document.getElementById('progressLabel').textContent =
-      'Section ' + (sec + 1) + ' of ' + SECTIONS + ' — ' + sectionNames[sec];
+      'Section ' + (sec + 1) + ' of ' + SECTIONS + ' - ' + sectionNames[sec];
     for (let i = 0; i < SECTIONS; i++) {
       const tab = document.getElementById('tab' + i);
       tab.className = 'stab' + (i < sec ? ' done' : i === sec ? ' active' : '');

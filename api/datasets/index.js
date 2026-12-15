@@ -1,5 +1,5 @@
-// GET  /api/datasets  — paginated list with search + category filter
-// POST /api/datasets  — submit a new dataset (auth required)
+// GET  /api/datasets  - paginated list with search + category filter
+// POST /api/datasets  - submit a new dataset (auth required)
 import { HeadObjectCommand, S3Client } from '@aws-sdk/client-s3';
 import { supabaseAdmin, verifyAuth } from '../../lib/supabase.js';
 import { resend, FROM, datasetSubmittedEmail } from '../../lib/resend.js';
